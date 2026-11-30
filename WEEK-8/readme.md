@@ -12,10 +12,9 @@ Run
  
      pip install -r requirements.txt
 then
+     
      py main.py
 
-Expected output (shapes only — numbers are random every run)
-
-Scaled Dot-Product Attention: Output Shape torch.Size([1, 3, 4])
-
-Multi-Head Attention (embed_dim=8, num_heads=2): Attention Weights Shape torch.Size([1, 2, 3, 3]), Output Shape torch.Size([1, 3, 8])
+Expected output 
+1. Scaled Dot-Product Attention: Output Shape torch.Size([1, 3, 4])
+2. Multi-Head Attention (embed_dim=8, num_heads=2): Attention Weights Shape torch.Size([1, 2, 3, 3]), Output Shape torch.Size([1, 3, 8])
